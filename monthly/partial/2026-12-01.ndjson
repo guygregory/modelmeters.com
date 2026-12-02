@@ -1,9 +1,9 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "5.6 terra LongCo Cd Wr Std Gl 1M Tokens", "unitPrice": 5.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "56terra ShCo Opt Fl Gl 1M Tokens", "unitPrice": 6.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6-sol LongCo Cd Wr PP DZ 1M Tokens", "unitPrice": 11.0, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mngd A100_80GB Dz", "unitPrice": 4.345, "unitOfMeasure": "1 Hour"}
 {"productName": "Managed Compute", "meterName": "Mngd A100_80GB Dz", "unitPrice": 4.74, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT5", "meterName": "56sol LoCo Cd Inp Fl Gl 1M Tokens", "unitPrice": 0.4, "unitOfMeasure": "1M"}
+{"productName": "Managed Compute", "meterName": "Mngd A100_80GB Dz", "unitPrice": 4.345, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6-luna ShortCo Inp Std DZ 1M Tokens", "unitPrice": 0.12, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6-sol ShortCo Cd Inp Std Gl 1M Tokens", "unitPrice": 0.2, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.3 codex pp inp Gl 1M Tokens", "unitPrice": 3.5, "unitOfMeasure": "1M"}
@@ -12,6 +12,7 @@
 {"productName": "Azure OpenAI GPT6", "meterName": "6-astra ShortCo Cd Inp Std DZ 1M Tokens", "unitPrice": 1.1, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 mini pp Opt Gl 1M Tokens", "unitPrice": 9.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 mini cd Inp Gl 1M Tokens", "unitPrice": 0.075, "unitOfMeasure": "1M"}
+{"productName": "Azure OpenAI", "meterName": "embedding-ada-glbl Tokens", "unitPrice": 0.0001, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "chat-latest 05282026 opt Gl 1M Tokens", "unitPrice": 30.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.2 pp opt Dz 1M Tokens", "unitPrice": 30.8, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5 outpt Glbl 1M Tokens", "unitPrice": 10.0, "unitOfMeasure": "1M"}
@@ -47,10 +48,8 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "56sol ShCo Cd Wr Fl Gl 1M Tokens", "unitPrice": 2.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 opt Gl 1M Tokens", "unitPrice": 15.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o mini 0718 Batch Inp Data Zone Tokens", "unitPrice": 8.3e-05, "unitOfMeasure": "1K"}
-{"productName": "Managed Compute", "meterName": "Mngd H200_141GB Dz", "unitPrice": 10.01, "unitOfMeasure": "1 Hour"}
 {"productName": "Managed Compute", "meterName": "Mngd H200_141GB Dz", "unitPrice": 10.92, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.6 luna LongCo Cd Inp PP Gl 1M Tokens", "unitPrice": 0.08, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mngd H100_80GB Dz", "unitPrice": 8.701, "unitOfMeasure": "1 Hour"}
 {"productName": "Managed Compute", "meterName": "Mngd H100_80GB Dz", "unitPrice": 9.492, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6-sol ShortCo Inp Std DZ 1M Tokens", "unitPrice": 2.2, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 mini pp cd Inp Dz 1M Tokens", "unitPrice": 0.165, "unitOfMeasure": "1M"}
@@ -137,6 +136,7 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "5.6 sol ShortCo Cd Wr Std DZ 1M Tokens", "unitPrice": 6.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 nano cd Inp Gl 1M Tokens", "unitPrice": 0.02, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6.1-sol ShortCo Inp Std DZ 1M Tokens", "unitPrice": 2.4, "unitOfMeasure": "1M"}
+{"productName": "Managed Compute", "meterName": "Mngd H200_141GB Dz", "unitPrice": 10.01, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.6 luna ShortCo Cd Inp Std Gl 1M Tokens", "unitPrice": 0.02, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1 1217 Outp regnl Tokens", "unitPrice": 0.0792, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.6 luna LongCo Cd Wr Std DZ 1M Tokens", "unitPrice": 0.55, "unitOfMeasure": "1M"}
@@ -170,6 +170,7 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "5 mini pp cd Inp Gl 1M Tokens", "unitPrice": 0.045, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 pp inp Gl 1M Tokens", "unitPrice": 5.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6-sol LongCo Cd Inp PP Gl 1M Tokens", "unitPrice": 0.8, "unitOfMeasure": "1M"}
+{"productName": "Managed Compute", "meterName": "Mngd H100_80GB Dz", "unitPrice": 8.701, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4.1 mini pp Inp Dz Tokens", "unitPrice": 0.00077, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 nano Inp Gl 1M Tokens", "unitPrice": 0.2, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-0806-Outp-glbl Tokens", "unitPrice": 0.01, "unitOfMeasure": "1K"}

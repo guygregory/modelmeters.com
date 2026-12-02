@@ -1,5 +1,4 @@
 {"productName": "Azure OpenAI", "meterName": "Code-Interpreter-global Session", "unitPrice": 0.03, "unitOfMeasure": "1"}
-{"productName": "Azure OpenAI", "meterName": "embedding-ada-glbl Tokens", "unitPrice": 0.0001, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Speech-Text to Speech-global Characters", "unitPrice": 15.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "davinci-002-FT-Trng-regnl tkn Tokens", "unitPrice": 0.006, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Inp-glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
