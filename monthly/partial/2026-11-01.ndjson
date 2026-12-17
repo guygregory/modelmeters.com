@@ -154,7 +154,7 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "56luna ShCo CdWr12h Gl 1M Tokens", "unitPrice": 0.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "61sol ShCo Cd Wr 12hr Gl 1M Tokens", "unitPrice": 5.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6.2-astra ShCo Cd Wr Std DZ 1M Tokens", "unitPrice": 12.0, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mngd Hosting Gl", "unitPrice": 35.15, "unitOfMeasure": "1 Hour"}
+{"productName": "Managed Compute", "meterName": "Mngd Hosting 3 Gl", "unitPrice": 35.15, "unitOfMeasure": "1 Hour"}
 {"productName": "MAI Models", "meterName": "MAI-Code-2-Flash Opt glbl 1M Tokens", "unitPrice": 0.25, "unitOfMeasure": "1M"}
 {"productName": "Azure Baseten Models", "meterName": "V4.1 Flash1017 Inp DZ 1M Tokens", "unitPrice": 0.33, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "Image-2.6-flare txt cd inp Gl 1M Tokens", "unitPrice": 1.25, "unitOfMeasure": "1M"}
@@ -219,7 +219,7 @@
 {"productName": "Azure OpenAI GPT6", "meterName": "6sol ShCo Cd Wr 12hr Gl 1M Tokens", "unitPrice": 5.0, "unitOfMeasure": "1M"}
 {"productName": "Azure Fal", "meterName": "Fal LTX 2.5 Fast Txt-Vd 720 Video", "unitPrice": 0.09, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6.2-sol ShCo Cd Wr Std Gl 1M Tokens", "unitPrice": 2.5, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mangd Hosting DZ", "unitPrice": 38.665, "unitOfMeasure": "1 Hour"}
+{"productName": "Managed Compute", "meterName": "Mangd Hosting 3 USDZ", "unitPrice": 38.665, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure Kimi", "meterName": "Kimi 3.1 Pro Inp DZ 1M Tokens", "unitPrice": 2.53, "unitOfMeasure": "1M"}
 {"productName": "MAI Models", "meterName": "MAI-Code-2-Flash Inp glbl 1M Tokens", "unitPrice": 0.05, "unitOfMeasure": "1M"}
 {"productName": "Azure Baseten Models", "meterName": "Kimi K3.1 Inp DZ 1M Tokens", "unitPrice": 2.2, "unitOfMeasure": "1M"}
@@ -299,7 +299,7 @@
 {"productName": "Azure Mistral Models", "meterName": "Large 4 Cached Glbl Tokens", "unitPrice": 8.7e-05, "unitOfMeasure": "1K"}
 {"productName": "Microsoft Decision Models", "meterName": "Decision 1.1 DZ 1M Tokens", "unitPrice": 0.046, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT6", "meterName": "6astra ShCo Cd Wr 12hr Fl Gl 1M Tokens", "unitPrice": 12.5, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mangd Hosting DZ", "unitPrice": 42.18, "unitOfMeasure": "1 Hour"}
+{"productName": "Managed Compute", "meterName": "Mangd Hosting 3 USDZ", "unitPrice": 42.18, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure Deepseek Models", "meterName": "V4.1Flash 1017 Opt DZ 1M Tokens", "unitPrice": 1.32, "unitOfMeasure": "1M"}
 {"productName": "FT Models", "meterName": "Muse Glimmer SFT Dev 1M Tokens", "unitPrice": 1.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "56luna LoCo CdWr12h Dz 1M Tokens", "unitPrice": 1.2, "unitOfMeasure": "1M"}
@@ -406,7 +406,7 @@
 {"productName": "Cohere Models", "meterName": "Rerank V5 Fast DZ 1M Tokens", "unitPrice": 0.022, "unitOfMeasure": "1M"}
 {"productName": "MAI Models", "meterName": "MAI-Code-2-Flash Inp glbl 1M Tokens", "unitPrice": 0.06875, "unitOfMeasure": "1M"}
 {"productName": "Azure Deepseek Models", "meterName": "V4.1 Flash1017 Opt Glbl 1M Tokens", "unitPrice": 1.5, "unitOfMeasure": "1M"}
-{"productName": "Managed Compute", "meterName": "Mangd Hosting DZ", "unitPrice": 48.33125, "unitOfMeasure": "1 Hour"}
+{"productName": "Managed Compute", "meterName": "Mangd Hosting 3 USDZ", "unitPrice": 48.33125, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure Kimi", "meterName": "Kimi 3.1 Pro Cached DZ 1M Tokens", "unitPrice": 0.31625, "unitOfMeasure": "1M"}
 {"productName": "MAI Models", "meterName": "Cyber-2-Flash Cd Input glbl 1M Tokens", "unitPrice": 0.006875, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "56 sol ShortCo Opt Std Rg 1M Tokens", "unitPrice": 25.0, "unitOfMeasure": "1M"}
