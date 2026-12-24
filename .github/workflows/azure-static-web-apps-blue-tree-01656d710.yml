@@ -32,6 +32,7 @@ jobs:
         run: |
           # Python generates the committed data in a separate workflow.
           mkdir dist
+          cp staticwebapp.config.json dist/
           cp -R img index.html site.css favorites.yaml metadata.json prices.ndjson prices-github.ndjson dist/
           cp --parents github/index.html agent/index.html agent/rss.xml monthly/index.html \
             monthly/aisummary/{index.json,*.md} monthly/{full,partial}/*.ndjson dist/
