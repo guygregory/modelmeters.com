@@ -174,6 +174,12 @@ When changing the monthly archive layout, update [consolidate-ai-summaries.py](c
 
 The project automatically deploys to Azure Static Web Apps via GitHub Actions when changes are pushed to the main branch.
 
+During deployment, [compress-prices.mjs](.github/scripts/compress-prices.mjs) uses Node's built-in Brotli encoder to create `dist/prices.ndjson.br` and `dist/prices-github.ndjson.br`. It verifies that each copy decompresses to the original bytes before upload. Both original files stay in `dist/` for clients that need them.
+
+[Azure Static Web Apps](https://learn.microsoft.com/azure/static-web-apps/faq#how-do-i-enable-gzip-or-brotli-compression) serves the compressed copies at the existing URLs when the browser supports Brotli. The two routes in [staticwebapp.config.json](staticwebapp.config.json) set `Vary: Accept-Encoding` so caches distinguish the compressed and original responses.
+
+To check a deployment, inspect the price request in the browser's Network panel for `Content-Encoding: br` and `Vary: Accept-Encoding`. The local Python server continues to serve the original files.
+
 ## Project Structure
 
 ```

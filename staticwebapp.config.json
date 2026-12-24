@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "route": "/prices.ndjson",
+      "headers": { "Vary": "Accept-Encoding" }
+    },
+    {
+      "route": "/prices-github.ndjson",
+      "headers": { "Vary": "Accept-Encoding" }
+    }
+  ]
+}

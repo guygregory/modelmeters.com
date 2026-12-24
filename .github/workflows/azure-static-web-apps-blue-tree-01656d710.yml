@@ -32,12 +32,16 @@ jobs:
         run: |
           # Python generates the committed data in a separate workflow.
           mkdir dist
+          cp staticwebapp.config.json dist/
           cp -R img index.html site.css favorites.yaml metadata.json prices.ndjson prices-github.ndjson dist/
           cp --parents github/index.html agent/index.html agent/rss.xml monthly/index.html \
             monthly/aisummary/{index.json,*.md} monthly/{full,partial}/*.ndjson dist/
 
           # Preserve public /agent/ aliases without copying scripts or relying on symlink support.
           cp -R dist/monthly/{aisummary,full,partial} dist/agent/
+      - name: Compress and verify pricing files
+        run: |
+          node .github/scripts/compress-prices.mjs
           echo "Static files to deploy: $(find dist -type f | wc -l)"
       - name: Deploy static site
         id: builddeploy
