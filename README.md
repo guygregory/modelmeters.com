@@ -153,6 +153,12 @@ The minimal solution takes advantage of free tiers where available, and has been
    # Visit http://localhost:8000
    ```
 
+### Reviewing the summary prompt
+
+Edit [prompts/ai-summary.md](prompts/ai-summary.md) as plain Markdown. [ai-summary.py](ai-summary.py) sends it as `instructions` and passes the dated NDJSON separately as `input` to the Responses API. No placeholders or escaping are needed. The script supplies the date heading, disclaimer and token counts.
+
+After installing `requirements.txt`, run `python -m unittest discover -s tests -b` to check the request and file handling offline. To review the wording with a configured model, run `python ai-summary.py --date 2026-03-01 --force` in a disposable checkout. This replaces that date's summary. Compare the result with [the source rows](monthly/partial/2026-03-01.ndjson), particularly the separate Rerank v4 Fast and Pro rates per 1,000 searches.
+
 ### UI Development and Checks
 
 The pricing explorers and summary pages share [site.css](site.css). The IBM Plex Sans font and Lucide icons are served locally from [img/fonts](img/fonts) and [img/icons](img/icons), with their license files. No application build step is required.

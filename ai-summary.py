@@ -2,7 +2,6 @@ import os
 import sys
 import argparse
 from datetime import datetime
-#from urllib import response
 from openai import OpenAI
 from dotenv import load_dotenv
 import time
@@ -54,51 +53,8 @@ _initialize_env()
 now = datetime.now()
 current_date_uk = f"{now.day} {now.strftime('%B %Y')}"
 
-system_message = """
-
-<general instructions>
-You are a helpful AI assistant that summarises a price list file of new Microsoft Foundry Model meters, and provides a concise overview of the file. The file is provided in ndjson format. Stick to the facts. Do not include a title or preamble.
-When summarising, group the models by model provider (using heading level 3), and try to summarise one model per bullet point.
-
-<general instructions/>
-
-<output sections>
-
-A summary of the new Microsoft Foundry Model meters, grouped by model provider.
-
-After each model group, use the Microsoft Learn MCP tool to provide links to the documentation for each specific model family, or service mentioned.
-
-<pricing format>
-
-- All the prices are in USD, show prices with a dollar sign.
-- Do not write $3.0 per 1 Hour, write $3/hour. Same for seconds.
-- For $3.0 per 1K tokens, write $3/1k tokens.
-- For $3.0 per 1M tokens, write $3/1M tokens.
-- Do not round up or round down pricing
-- When there are multiple prices for the same model, don't quote the range or individual prices, just state "from $(lowest price)".
-- Express prices given in scientific notation as a decimal amount. e.g 5e-05 will be $0.00005
-- Unless otherwise specified, quote the exact price listed.
-
-<pricing format/>
-
-<common abbreviations>
-Reasoning
-Data Zone
-Batch
-Cached
-Input
-Output
-Priority Processing
-Short context
-Long context
-
-<common abbreviations>
-
-"""
-
 
 def main():
-    # Match ai-summary.py: accept --date and resolve paths relative to this file
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("--date", dest="date", type=str, help="Date in YYYY-MM-DD format")
     parser.add_argument("--force", dest="force", action="store_true", help="Overwrite existing summary if present")
@@ -117,6 +73,7 @@ def main():
     date_str = parsed_date.strftime("%Y-%m-%d")
 
     base_dir = os.path.dirname(os.path.abspath(__file__))
+    prompt_path = os.path.join(base_dir, "prompts", "ai-summary.md")
     input_path = os.path.join(base_dir, "monthly", "partial", f"{date_str}.ndjson")
     output_dir = os.path.join(base_dir, "monthly", "aisummary")
     output_path = os.path.join(output_dir, f"{date_str}.md")
@@ -132,10 +89,17 @@ def main():
         print(f"Info: --force set; overwriting existing summary: {output_path}")
 
     try:
-        with open(input_path, "r", encoding="utf-8") as f:
+        with open(prompt_path, encoding="utf-8") as f:
+            instructions = f.read().strip()
+        if not instructions:
+            raise ValueError(f"Empty prompt file: {prompt_path}")
+
+        with open(input_path, encoding="utf-8") as f:
             ndjson_content = f.read()
-    except Exception as e:
-        print(f"Error reading input file: {e}")
+        if not ndjson_content.strip():
+            raise ValueError(f"Empty meter file: {input_path}")
+    except (OSError, ValueError) as e:
+        print(f"Error reading summary inputs: {e}")
         sys.exit(4)
 
     # Ensure required Azure environment variables are present (loaded globally at import time)
@@ -156,26 +120,28 @@ def main():
         response = client.responses.create(
             model=azure_model,
             **({"reasoning": {"effort": reasoning_effort}} if azure_model.lower() == "gpt-5" else {}),
-            instructions=system_message,
-            tools=[
-            {
-            "type": "mcp",
-            "server_label": "MicrosoftLearn",
-            "server_url": "https://learn.microsoft.com/api/mcp",
-            "require_approval": "never",
-            },
-            ],
+            instructions=instructions,
             input=ndjson_content,
+            tools=[
+                {
+                    "type": "mcp",
+                    "server_label": "MicrosoftLearn",
+                    "server_url": "https://learn.microsoft.com/api/mcp",
+                    "require_approval": "never",
+                },
+            ],
         )
         api_call_seconds = time.perf_counter() - start_time
     except Exception as e:
         print(f"Error from model API: {e}")
         sys.exit(5)
 
-    content = getattr(response, "output_text", "")
+    # A saved summary is skipped on subsequent runs, even if generation was cut short.
+    content = (response.output_text or "").strip()
+    if response.status != "completed" or not content:
+        print(f"Error: incomplete or empty summary (status: {response.status}).")
+        sys.exit(5)
 
-    # print(response)
-    # Print output tokens by parsing the JSON-like response
     # Minimal token usage extraction
     usage = getattr(response, "usage", None)
     if hasattr(usage, "model_dump"):
@@ -221,7 +187,7 @@ def main():
     try:
         os.makedirs(output_dir, exist_ok=True)
         full_date_title = f"# {parsed_date.day} {parsed_date.strftime('%B %Y')}\n\n"
-        final_markdown = f"{full_date_title}{content or ''}\n\n{disclaimer}"
+        final_markdown = f"{full_date_title}{content}\n\n{disclaimer}"
         with open(output_path, "w", encoding="utf-8") as f:
             f.write(final_markdown)
     except Exception as e:
