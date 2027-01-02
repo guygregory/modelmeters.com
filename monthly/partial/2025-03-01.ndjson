@@ -31,7 +31,6 @@
 {"productName": "Azure OpenAI", "meterName": "o1-pro Inp regnl Tokens", "unitPrice": 0.165, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "computer-use-outp-glbl Tokens", "unitPrice": 0.012, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1-pro Inp glbl Tokens", "unitPrice": 0.15, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "text-embedding-3-small-glbl Tokens", "unitPrice": 2e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure Deepseek Models", "meterName": "V3 Inp regnl Tokens", "unitPrice": 0.00125, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "computer-use-inpt-datazone Tokens", "unitPrice": 0.0033, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 Outp Data Zone Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
@@ -42,13 +41,11 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4-32K-Outp-glbl Tokens", "unitPrice": 0.12, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Code-Interpreter-global Session", "unitPrice": 0.03, "unitOfMeasure": "1"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-8K-Outp-glbl Tokens", "unitPrice": 0.06, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "babbage-002-base-glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Image-DALL-E-2-glbl Images", "unitPrice": 2.0, "unitOfMeasure": "100"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 Inp regnl Tokens", "unitPrice": 0.003025, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Assistants-File Search-glbl GB", "unitPrice": 0.1, "unitOfMeasure": "1/Day"}
 {"productName": "Azure OpenAI", "meterName": "babbage-002-FT-Outp-glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-1106 Outp-glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "Image-Dall-E-3 Std HighRes-glbl Images", "unitPrice": 8.0, "unitOfMeasure": "100"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 Outp regnl Tokens", "unitPrice": 0.0121, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-turbo-Vision-128K Inp-glbl Tokens", "unitPrice": 0.01, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-32K-Inp-glbl Tokens", "unitPrice": 0.06, "unitOfMeasure": "1K"}
@@ -57,7 +54,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-Inp-glbl Tokens", "unitPrice": 0.003, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "davinci-002-FT-Outp-glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-Inp-glbl Tokens", "unitPrice": 0.0015, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "Image-Dall-E-3 Std LowRes-glbl Images", "unitPrice": 4.0, "unitOfMeasure": "100"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-0125 Inp-glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-Instruct-Outp-glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "davinci-002-FT-Inp-glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
@@ -66,7 +62,6 @@
 {"productName": "Azure OpenAI", "meterName": "davinci-002-FT-Trng-glbl Unit", "unitPrice": 40.0, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "babbage-002-FT-Hstng-glbl Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-Instruct-Inp-glbl Tokens", "unitPrice": 0.0015, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 Inp Data Zone Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "file-search-tool-calls-rgnl Calls", "unitPrice": 3.025, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Image-Dall-E-3 HD HighRes-glbl Images", "unitPrice": 12.0, "unitOfMeasure": "100"}
 {"productName": "Azure OpenAI", "meterName": "davinci-002-FT-Hstng-glbl Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}

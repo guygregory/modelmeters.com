@@ -103,8 +103,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4-turbo-Vision-128K Input-regional Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 720p 1-5s regnl Video", "unitPrice": 0.45, "unitOfMeasure": "1 Second"}
 {"productName": "Azure Grok Models", "meterName": "Grok4 Fast Outp DZone Tokens", "unitPrice": 0.0019, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Trng-regnl tkn Tokens", "unitPrice": 0.00968, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "Code-Interpreter-regnl EP Session", "unitPrice": 0.033, "unitOfMeasure": "1"}
 {"productName": "Azure AI Foundry Provisioned Throughput Reservation", "meterName": "Provisioned Managed Data Zone Unit", "unitPrice": 286.0, "unitOfMeasure": "1/Hour"}
 {"productName": "Azure AI Foundry Provisioned Throughput Reservation", "meterName": "Provisioned Managed Data Zone Unit", "unitPrice": 2916.0, "unitOfMeasure": "1/Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Hstng-regnl Unit", "unitPrice": 2.057, "unitOfMeasure": "1 Hour"}
@@ -119,17 +117,16 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16K-1106 Input-regional Tokens", "unitPrice": 0.0011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Hstng-regnl Unit", "unitPrice": 1.87, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 720p 11-15s regnl Video", "unitPrice": 0.65, "unitOfMeasure": "1 Second"}
-{"productName": "Azure OpenAI", "meterName": "Assistants-File Search-regnl GB", "unitPrice": 0.132, "unitOfMeasure": "1/Day"}
+{"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Trng-regnl tkn Tokens", "unitPrice": 0.00968, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 1080p 1-5s regnl Video", "unitPrice": 1.3, "unitOfMeasure": "1 Second"}
-{"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Trng-regnl Unit", "unitPrice": 49.5, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-Turbo-Batch-128K Outp-glbl Tokens", "unitPrice": 0.015, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-turbo-Vision-128K Output-regional Tokens", "unitPrice": 0.033, "unitOfMeasure": "1K"}
+{"productName": "Azure OpenAI", "meterName": "Assistants-File Search-regnl GB", "unitPrice": 0.132, "unitOfMeasure": "1/Day"}
 {"productName": "Azure Grok Models", "meterName": "Grok4 Fast Inp DZone Tokens", "unitPrice": 0.00048, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Hstng-regnl Unit", "unitPrice": 1.87, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-turbo-Vision-128K Input-regional Tokens", "unitPrice": 0.0121, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 480p Sq 1-20s regnl Video", "unitPrice": 0.15, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-trb16K-Batch-Outp-glbl Tokens", "unitPrice": 0.001, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Trng-regnl Unit", "unitPrice": 74.8, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-trb16K-Batch-125-Inp-glbl Tokens", "unitPrice": 0.00025, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Hstng-regnl Unit", "unitPrice": 2.057, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16K-1106 Output-regional Tokens", "unitPrice": 0.00242, "unitOfMeasure": "1K"}
@@ -138,7 +135,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "Sora 720p Sq 1-20s regnl Video", "unitPrice": 0.3, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Inp-regnl Tokens", "unitPrice": 0.000605, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 1080p 16-20s regnl Video", "unitPrice": 3.6, "unitOfMeasure": "1 Second"}
-{"productName": "Azure OpenAI", "meterName": "embedding-ada-regional Tokens", "unitPrice": 0.000132, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "text-embedding-3-small-regional Tokens", "unitPrice": 2.7e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 720p 6-10s regnl Video", "unitPrice": 0.5, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16K-1106 Output-regional Tokens", "unitPrice": 0.0022, "unitOfMeasure": "1K"}
@@ -147,13 +143,13 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Outp-regnl Tokens", "unitPrice": 0.00165, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 480p 1-20s regnl Video", "unitPrice": 0.2, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-Instruct-Input-regional Tokens", "unitPrice": 0.001815, "unitOfMeasure": "1K"}
+{"productName": "Azure OpenAI", "meterName": "Code-Interpreter-regnl EP Session", "unitPrice": 0.033, "unitOfMeasure": "1"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Outp-regnl Tokens", "unitPrice": 0.00165, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-Instruct-Output-regional Tokens", "unitPrice": 0.00242, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Image-Dall-E-3 HD LowRes-regnl EP Images", "unitPrice": 9.68, "unitOfMeasure": "100"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 Inp glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Speech-Text to Speech HD-Regional Characters", "unitPrice": 36.3, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 nano Outp glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "Sora 1080p Sq 1-5s glbl Video", "unitPrice": 0.6, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 cached Inp glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Outp-regnl Tokens", "unitPrice": 0.001815, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Outp-regnl Tokens", "unitPrice": 0.001815, "unitOfMeasure": "1K"}
@@ -164,9 +160,9 @@
 {"productName": "Azure OpenAI Media", "meterName": "Sora 1080p 16-20s glbl Video", "unitPrice": 3.6, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 nano cached Inp glbl Tokens", "unitPrice": 2.5e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 Batch Inp glbl Tokens", "unitPrice": 0.001, "unitOfMeasure": "1K"}
+{"productName": "Azure OpenAI", "meterName": "gpt-35-turbo4K-FT-Trng-regnl Unit", "unitPrice": 49.5, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16K-0125 Input-regional Tokens", "unitPrice": 0.00066, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 Batch Outp glbl Tokens", "unitPrice": 0.004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "Sora 720p Sq 1-20s glbl Video", "unitPrice": 0.3, "unitOfMeasure": "1 Second"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 0513 Input regional Tokens", "unitPrice": 0.00605, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4-turbo-128K Output-regional Tokens", "unitPrice": 0.0396, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 1080p 1-5s glbl Video", "unitPrice": 1.3, "unitOfMeasure": "1 Second"}

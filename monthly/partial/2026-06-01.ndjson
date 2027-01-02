@@ -96,7 +96,6 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "5.5 LongCo inp Dz 1M Tokens", "unitPrice": 11.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 mini pp Opt Gl 1M Tokens", "unitPrice": 9.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1 model ft grader input Tokens", "unitPrice": 0.0165, "unitOfMeasure": "1K"}
-{"productName": "Cohere Models", "meterName": "Rerank v4 Fast DZ Search", "unitPrice": 2.2, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW Kimi K2.6 Outp DZ Tokens", "unitPrice": 0.0044, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-ft hosting global Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "o1 mini cached input regnl Tokens", "unitPrice": 0.000726, "unitOfMeasure": "1K"}
@@ -126,6 +125,7 @@
 {"productName": "Azure OpenAI", "meterName": "gpt4o realtime prvw text outp regn Tokens", "unitPrice": 0.0264, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GPT OSS 120B Cache Inp DZ Tokens", "unitPrice": 8.2e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 Inp glbl Tokens", "unitPrice": 0.002, "unitOfMeasure": "1K"}
+{"productName": "Cohere Models", "meterName": "Rerank v4 Fast DZ Search", "unitPrice": 2.2, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt4omini-aud1217 Inp DZone Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-dev-ft cchd inpt glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Reasoning", "meterName": "o4-mini 0416 Batch Inp Data Zone Tokens", "unitPrice": 0.00066, "unitOfMeasure": "1K"}
@@ -256,8 +256,6 @@
 {"productName": "Azure OpenAI", "meterName": "o3-ft mdl grdr opt Tokens", "unitPrice": 0.0088, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 mini cached input glbl Tokens", "unitPrice": 0.00055, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 2 dzone Second", "unitPrice": 0.11, "unitOfMeasure": "1"}
-{"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4o 0806 ft hosting Dz Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
-{"productName": "Azure OpenAI Embedding", "meterName": "text embedding 3 small DZ Tokens", "unitPrice": 2.4e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.3 chat inp Dz 1M Tokens", "unitPrice": 1.925, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-rt-aud-1217 Inp DZone Tokens", "unitPrice": 0.044, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 nano cached Inp regnl Tokens", "unitPrice": 3.3e-05, "unitOfMeasure": "1K"}
@@ -293,6 +291,7 @@
 {"productName": "Azure OpenAI Media", "meterName": "Image 2 img Batch inp Gl 1M Tokens", "unitPrice": 4.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 0513 Input global Tokens", "unitPrice": 0.005, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 opt Dz 1M Tokens", "unitPrice": 18.0, "unitOfMeasure": "1M"}
+{"productName": "Azure OpenAI Embedding", "meterName": "text embedding 3 small DZ Tokens", "unitPrice": 2.4e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-rt-txt-0603 cchd Inp DZn Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mini Outp glbl Tokens", "unitPrice": 0.0024, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o dev ft inpt glbl Tokens", "unitPrice": 0.00165, "unitOfMeasure": "1K"}
@@ -307,10 +306,6 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 inp Dz 1M Tokens", "unitPrice": 1.375, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o3 mini 0131 input glbl Tokens", "unitPrice": 0.0011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-0603-txt Inp glbl Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "5 pp opt Dz 1M Tokens", "unitPrice": 22.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt aud 0828 txt Outp DZone Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "Image 2 img opt DZ 1M Tokens", "unitPrice": 33.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mn cd in DZ 1215 1M Tokens", "unitPrice": 0.066, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-1217 Outp glbl Tokens", "unitPrice": 0.08, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 longco cd inp Dz 1M Tokens", "unitPrice": 0.55, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "gpt-5-codex-inp-dzone Tokens", "unitPrice": 0.001375, "unitOfMeasure": "1K"}
@@ -351,10 +346,6 @@
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5 Mini Inpt DZone 1M Tokens", "unitPrice": 0.275, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1 mini cached input Data Zone Tokens", "unitPrice": 0.000605, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 1217 Batch Inp Data Zone Tokens", "unitPrice": 0.00825, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mini cchd Inp rgnl Tokens", "unitPrice": 8e-05, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 Batch inp Gl 1M Tokens", "unitPrice": 0.625, "unitOfMeasure": "1M"}
-{"productName": "MAI Models", "meterName": "Image 2.5 Flash Text Input DZ Tokens", "unitPrice": 0.002406, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mini Outp regnl Tokens", "unitPrice": 0.003168, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o3-mini-ft model grader cchd inpt Tokens", "unitPrice": 0.000605, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt4omini-aud1217 Outp DZone Tokens", "unitPrice": 0.022, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o3-mini RFT Training global Unit", "unitPrice": 100.0, "unitOfMeasure": "1 Hour"}
@@ -387,7 +378,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt img mn in rg 1215 1M Tokens", "unitPrice": 1.056, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1 preview cached input glbl Tokens", "unitPrice": 0.0075, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-transcribe-txt-out-dz Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "Assistants-File Search-regnl GB", "unitPrice": 0.125, "unitOfMeasure": "1/Day"}
 {"productName": "Azure OpenAI", "meterName": "gpt4omini-aud1217-txt Outp glbl Tokens", "unitPrice": 0.0006, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-transcribe-aud-inp-rgnl Tokens", "unitPrice": 0.00396, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-nano-dev-ft opt glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
@@ -432,11 +422,6 @@
 {"productName": "Azure OpenAI", "meterName": "o1 1217 cached Inp glbl Tokens", "unitPrice": 0.0075, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 cached Inp regnl Tokens", "unitPrice": 0.00165, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt img 1.5 in img gl 1M Tokens", "unitPrice": 8.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt aud mini Inp glbl Tokens", "unitPrice": 0.01, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o mini 0718 cached Inp glbl Tokens", "unitPrice": 7.5e-05, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-0718-Outp-regnl Tokens", "unitPrice": 0.000792, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4.1 pp cd inp Dz Tokens", "unitPrice": 0.000963, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "text-embedding-3-large-regional Tokens", "unitPrice": 0.000172, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt img 0828 cchd Inp glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o 0806 cached Inp Data Zone Tokens", "unitPrice": 0.001375, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 pro opt Dz 1M Tokens", "unitPrice": 198.0, "unitOfMeasure": "1M"}
@@ -481,7 +466,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt aud 0828 Inp regnl Tokens", "unitPrice": 0.04224, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt 4o tcrb d txt out dz Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 Batch cd inp Dz 1M Tokens", "unitPrice": 0.06875, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-tts-aud-out-rgnl Tokens", "unitPrice": 0.01584, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o3 0416 Outp glbl Tokens", "unitPrice": 0.008, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt img mini cchd Inp DZn Tokens", "unitPrice": 8.8e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-ft model grader input Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
@@ -516,8 +500,6 @@
 {"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4.1 pp opt Dz Tokens", "unitPrice": 0.0154, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 1217 Inp glbl Tokens", "unitPrice": 0.015, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Sora 2 pro high res rgnl Second", "unitPrice": 0.66, "unitOfMeasure": "1"}
-{"productName": "Azure OpenAI", "meterName": "gpt4omini-rt-txt1217 Outp glbl Tokens", "unitPrice": 0.0024, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "5.5 ShortCo opt Gl 1M Tokens", "unitPrice": 30.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt txt 0828 Outp glbl Tokens", "unitPrice": 0.016, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.5 ShortCo PP cd inp Dz 1M Tokens", "unitPrice": 1.375, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1 preview input regnl Tokens", "unitPrice": 0.0198, "unitOfMeasure": "1K"}
@@ -539,6 +521,7 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-rt-txt-1217 cchd Inp DZn Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 mini Batch Inp Data Zone Tokens", "unitPrice": 0.000605, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 cd inp Dz 1M Tokens", "unitPrice": 0.1375, "unitOfMeasure": "1M"}
+{"productName": "MAI Models", "meterName": "Image 2.5 Flash Text Input DZ Tokens", "unitPrice": 0.002406, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 model ft grader output Tokens", "unitPrice": 0.066, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-ft input regional Tokens", "unitPrice": 0.00264, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4o dev ft cchd inpt glbl Tokens", "unitPrice": 0.0528, "unitOfMeasure": "1K"}
@@ -593,12 +576,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-mini-ft output global Tokens", "unitPrice": 0.0016, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt img mini cchd Inp glbl Tokens", "unitPrice": 8e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1-pro Inp regnl Tokens", "unitPrice": 0.198, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4.1 mini Inp glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4.1-mini-ft input global Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt4o mn trscb txt out rg 1215 1M Tokens", "unitPrice": 6.6, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o dev ft training glbl Tokens", "unitPrice": 0.0125, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 chat opt Dz 1M Tokens", "unitPrice": 11.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt img 1.5 out txt gl 1M Tokens", "unitPrice": 10.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-rt-txt-1217 cchd Inp glbl Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-image-1-inp-cached-img-dzone Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 preview cached input regnl Tokens", "unitPrice": 0.0099, "unitOfMeasure": "1K"}
@@ -624,13 +601,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-ft mdl grdr opt Tokens", "unitPrice": 0.0088, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-1217 Outp DZone Tokens", "unitPrice": 0.088, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-rt-txt-0603 Outp glbl Tokens", "unitPrice": 0.02, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "o3-mini-ft model grader input Tokens", "unitPrice": 0.00121, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt img 1.5 out img gl 1M Tokens", "unitPrice": 32.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o mini dev ft inpt glbl Tokens", "unitPrice": 0.0066, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o 1120 Inp Data Zone Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt aud mn txt out DZ 1215 1M Tokens", "unitPrice": 2.64, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt img mn cd in DZ 1215 1M Tokens", "unitPrice": 0.088, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "o1 1217 cached Inp Data Zone Tokens", "unitPrice": 0.00825, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 pro inp Gl 1M Tokens", "unitPrice": 30.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt4o realtimePrvwTxtInp DataZone Tokens", "unitPrice": 0.0055, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mn out rg 1215 1M Tokens", "unitPrice": 3.168, "unitOfMeasure": "1M"}
@@ -666,6 +636,7 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt txt mini Inp regnl Tokens", "unitPrice": 0.000792, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 nano cached Inp DZone Tokens", "unitPrice": 2.8e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-transcribe-txt-inp-dz Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
+{"productName": "Azure OpenAI", "meterName": "Assistants-File Search-regnl GB", "unitPrice": 0.125, "unitOfMeasure": "1/Day"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt img 1.5 in cd txt gl 1M Tokens", "unitPrice": 1.25, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt img 1 mini inp img glbl Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-image-1-output-img-glbl Tokens", "unitPrice": 0.04, "unitOfMeasure": "1K"}
@@ -723,7 +694,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt4omini-rt-aud1217 cchd Inp glbl Tokens", "unitPrice": 0.0003, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o1 mini input Data Zone Tokens", "unitPrice": 0.00121, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "o3 0416 Batch Outp glbl Tokens", "unitPrice": 0.004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-0806-FT-Hstng-glbl Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt img mini Inp glbl Tokens", "unitPrice": 0.0008, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-0718-Batch-Outp-glbl Tokens", "unitPrice": 0.0003, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt 4.1 mini Batch Outp DZone Tokens", "unitPrice": 0.00088, "unitOfMeasure": "1K"}
@@ -740,14 +710,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2 Text opt Gl 1M Tokens", "unitPrice": 24.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.3 chat opt Gl 1M Tokens", "unitPrice": 14.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-1217 Inp glbl Tokens", "unitPrice": 0.04, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "GPT 5 Mini cchd Inpt DZone 1M Tokens", "unitPrice": 0.0275, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o 0513 Output global Tokens", "unitPrice": 0.015, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt aud mn in rg 1215 1M Tokens", "unitPrice": 13.2, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "Sora 2 pro high res dzone Second", "unitPrice": 0.55, "unitOfMeasure": "1"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-transcribe-txt-inp-rgnl Tokens", "unitPrice": 0.00165, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-0718-FT-inp-glbl Tokens", "unitPrice": 0.00015, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "o3 0416 Batch Outp Data Zone Tokens", "unitPrice": 0.0044, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-image-1-inp-cached-txt-glbl Tokens", "unitPrice": 0.00125, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4o 0806 ft cd inp Dz Tokens", "unitPrice": 0.001375, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-0603-txt Outp DZone Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt aud 0828 Outp glbl Tokens", "unitPrice": 0.064, "unitOfMeasure": "1K"}
@@ -782,15 +744,6 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-0718-FT-Hstng-glbl Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 nano cd Inp Gl 1M Tokens", "unitPrice": 0.02, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "GPT 5 Mini cchd Inpt Glbl 1M Tokens", "unitPrice": 0.025, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "o3 0416 Outp Data Zone Tokens", "unitPrice": 0.0088, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-0806-Batch-Outp-glbl Tokens", "unitPrice": 0.005, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "5.1 codex max opt Dz 1M Tokens", "unitPrice": 11.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "o3-mini-ft hosting global Unit", "unitPrice": 1.02, "unitOfMeasure": "1 Hour"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4.1-nano-ft input global Tokens", "unitPrice": 0.0001, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "GPT 5.1 chat inp Gl 1M Tokens", "unitPrice": 1.25, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-mini-tts-aud-out-dz Tokens", "unitPrice": 0.0132, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4o 0806 ft inp Dz Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4o-0806-Inp-regnl Tokens", "unitPrice": 0.0033, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-1217 Inp DZone Tokens", "unitPrice": 0.044, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4.1 mini ft hosting Dz Unit", "unitPrice": 1.7, "unitOfMeasure": "1 Hour"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4.1-mini FT Training global Tokens", "unitPrice": 0.005, "unitOfMeasure": "1K"}
@@ -801,7 +754,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "Sora 2 pro dzone Second", "unitPrice": 0.33, "unitOfMeasure": "1"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt aud mn in DZ 1215 1M Tokens", "unitPrice": 11.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt rt txt 0828 cchd Inp glbl Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4o 0513 Batch Outp Data Zone Tokens", "unitPrice": 0.00825, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt4omini-rt-txt1217 cchd Inp rgnl Tokens", "unitPrice": 0.000396, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "Image 2 txt inp Gl 1M Tokens", "unitPrice": 5.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "o1-pro Inp glbl Tokens", "unitPrice": 0.15, "unitOfMeasure": "1K"}
@@ -821,7 +773,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt img 1.5 in txt DZ 1M Tokens", "unitPrice": 5.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5.4 mini cd Inp Gl 1M Tokens", "unitPrice": 0.075, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-transcribe-txt-out-rgnl Tokens", "unitPrice": 0.0132, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "5.4 longco inp Dz 1M Tokens", "unitPrice": 5.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16k-Input-regional Tokens", "unitPrice": 0.003, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI PP FT GPT4s", "meterName": "4.1 ft inp Dz Tokens", "unitPrice": 0.0022, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI GPT5", "meterName": "5 mini pp Opt Dz 1M Tokens", "unitPrice": 3.96, "unitOfMeasure": "1M"}
@@ -924,8 +875,3 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-aud-0603-txt Inp DZone Tokens", "unitPrice": 0.00275, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-0806-Batch-Inp-glbl Tokens", "unitPrice": 0.00125, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-4o-transcribe-aud-inp-glbl Tokens", "unitPrice": 0.006, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI GPT5", "meterName": "5.4 cd inp Gl 1M Tokens", "unitPrice": 0.25, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt aud mini Inp DZone Tokens", "unitPrice": 0.011, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "Image 2 img cd inp Gl 1M Tokens", "unitPrice": 2.0, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI", "meterName": "gpt 4.1 nano Outp Data Zone Tokens", "unitPrice": 0.00044, "unitOfMeasure": "1K"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt rt img 0828 Inp rgnl Tokens", "unitPrice": 0.0066, "unitOfMeasure": "1K"}

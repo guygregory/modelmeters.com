@@ -20,4 +20,3 @@
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo-16k-Output-regional Tokens", "unitPrice": 0.004, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "gpt-35-turbo16K-FT-Outp-glbl Tokens", "unitPrice": 0.0015, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI", "meterName": "Provisioned Throughput - Overage Unit", "unitPrice": 2.0, "unitOfMeasure": "1/Hour"}
-{"productName": "Azure OpenAI", "meterName": "gpt-4-8K-Output-regional Tokens", "unitPrice": 0.06, "unitOfMeasure": "1K"}

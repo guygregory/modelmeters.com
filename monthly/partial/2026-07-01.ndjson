@@ -24,7 +24,6 @@
 {"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1 Text inp Gl 1M Tokens", "unitPrice": 4.0, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1-mini Text opt Gl 1M Tokens", "unitPrice": 2.4, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1 Image cd inp DZ 1M Tokens", "unitPrice": 0.55, "unitOfMeasure": "1M"}
-{"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1-mini Image cd inp DZ 1M Tokens", "unitPrice": 0.088, "unitOfMeasure": "1M"}
 {"productName": "Azure Kimi", "meterName": "K2.7 Code cached glbl Tokens", "unitPrice": 0.00019, "unitOfMeasure": "1K"}
 {"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1 Image inp DZ 1M Tokens", "unitPrice": 5.5, "unitOfMeasure": "1M"}
 {"productName": "Azure OpenAI OSS Models", "meterName": "OSS-20b FT Deployment Hosting Unit", "unitPrice": 0.3, "unitOfMeasure": "1/Hour"}
@@ -113,6 +112,7 @@
 {"productName": "Azure Grok Models", "meterName": "4.3 Inp Glbl L Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "Large 3 Outp glbl Tokens", "unitPrice": 0.0015, "unitOfMeasure": "1K"}
 {"productName": "Azure Kimi", "meterName": "K2.5 Thinking Inp glbl Tokens", "unitPrice": 0.0006, "unitOfMeasure": "1K"}
+{"productName": "Azure OpenAI Media", "meterName": "gpt-realtime-2.1-mini Image cd inp DZ 1M Tokens", "unitPrice": 0.088, "unitOfMeasure": "1M"}
 {"productName": "Azure Llama Models", "meterName": "3.3 70b FT DZ Deployment Hosting Unit", "unitPrice": 0.33, "unitOfMeasure": "1/Hour"}
 {"productName": "Azure OpenAI OSS Models", "meterName": "OSS-20b FT Tokens", "unitPrice": 0.0036, "unitOfMeasure": "1K"}
 {"productName": "Azure Kimi", "meterName": "K2.7 Code cached glbl Tokens", "unitPrice": 0.000238, "unitOfMeasure": "1K"}
@@ -160,7 +160,6 @@
 {"productName": "Azure Mistral Models", "meterName": "Doc AI 2512 Dzone Pages", "unitPrice": 3.3, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "Codestral Outp glbl Tokens", "unitPrice": 0.0009, "unitOfMeasure": "1K"}
 {"productName": "Azure BFL Flux Models", "meterName": "Flux 1.1 Pro glbl Images", "unitPrice": 40.0, "unitOfMeasure": "1K"}
-{"productName": "Azure Llama Models", "meterName": "3.3 70b FT Tokens", "unitPrice": 0.0045, "unitOfMeasure": "1K"}
 {"productName": "Cohere Models", "meterName": "Rerank v4 Fast Glbl Search", "unitPrice": 2.0, "unitOfMeasure": "1K"}
 {"productName": "Azure Deepseek Models", "meterName": "V3-0324 Outp DZone Tokens", "unitPrice": 0.005, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "Large 3 Inp glbl Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
@@ -172,20 +171,19 @@
 {"productName": "Azure Fireworks Models", "meterName": "FW DeepSeek-V4-Pro Ch Inp DZ Tokens", "unitPrice": 0.00017, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GLM 5 Outp DZ Tokens", "unitPrice": 0.00352, "unitOfMeasure": "1K"}
 {"productName": "Cohere Models", "meterName": "Command A Inp Glbl Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
-{"productName": "Azure Fireworks Models", "meterName": "FW Kimi K2.5 Cache Inp DZ Tokens", "unitPrice": 0.00011, "unitOfMeasure": "1K"}
 {"productName": "Azure Deepseek Models", "meterName": "V3-0324 Inp DZone Tokens", "unitPrice": 0.00125, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GPT OSS 120B Outp DZ Tokens", "unitPrice": 0.00066, "unitOfMeasure": "1K"}
-{"productName": "Azure Fireworks Models", "meterName": "FW Kimi K2.5 Inp DZ Tokens", "unitPrice": 0.00066, "unitOfMeasure": "1K"}
-{"productName": "Azure Phi Models", "meterName": "Phi-4-Mini-Output Tokens", "unitPrice": 0.0003, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW MiniMax 3 Cache Inp DZ Tokens", "unitPrice": 6.6e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure Grok Models", "meterName": "4.3 Inp Glbl Tokens", "unitPrice": 0.00125, "unitOfMeasure": "1K"}
 {"productName": "Azure Phi Models", "meterName": "Phi-4-Input Tokens", "unitPrice": 0.000125, "unitOfMeasure": "1K"}
 {"productName": "Azure Llama Models", "meterName": "Llama3.3 70b-IN-FT Tokens", "unitPrice": 0.00071, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GLM 5.1 Inp DZ Tokens", "unitPrice": 0.00154, "unitOfMeasure": "1K"}
+{"productName": "Azure Llama Models", "meterName": "3.3 70b FT Tokens", "unitPrice": 0.0045, "unitOfMeasure": "1K"}
 {"productName": "Azure Grok Models", "meterName": "4.3 Cached Inp Glbl Tokens", "unitPrice": 0.0002, "unitOfMeasure": "1K"}
 {"productName": "Cohere Models", "meterName": "Command A Plus Inp DZ 1M Tokens", "unitPrice": 1.1, "unitOfMeasure": "1M"}
 {"productName": "Azure Deepseek Models", "meterName": "V3.2 SP Outp glbl Tokens", "unitPrice": 0.00168, "unitOfMeasure": "1K"}
 {"productName": "Azure Kimi", "meterName": "K2.7 Code Outp glbl Tokens", "unitPrice": 0.005, "unitOfMeasure": "1K"}
+{"productName": "Azure Phi Models", "meterName": "Phi-4-Mini-Output Tokens", "unitPrice": 0.0003, "unitOfMeasure": "1K"}
 {"productName": "Azure Deepseek Models", "meterName": "V3-0324 Inp glbl Tokens", "unitPrice": 0.00114, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW DeepSeek V3.2 Outp DZ Tokens", "unitPrice": 0.00185, "unitOfMeasure": "1K"}
 {"productName": "Azure BFL Flux Models", "meterName": "Flux 1.1 Pro Dzone Images", "unitPrice": 44.0, "unitOfMeasure": "1K"}
@@ -193,18 +191,17 @@
 {"productName": "Azure Grok Models", "meterName": "Code Fast 1 Inp DZone Tokens", "unitPrice": 0.00022, "unitOfMeasure": "1K"}
 {"productName": "Azure BFL Flux Models", "meterName": "Flex DZone Megapixel", "unitPrice": 0.055, "unitOfMeasure": "1"}
 {"productName": "Azure Mistral Models", "meterName": "Ministral 3B Model Out-FT Tokens", "unitPrice": 0.00015, "unitOfMeasure": "1K"}
-{"productName": "Azure Kimi", "meterName": "K2.5 cached glbl Tokens", "unitPrice": 0.000125, "unitOfMeasure": "1K"}
 {"productName": "Azure Llama Models", "meterName": "Llama 3.3 70B Inp glbl Tokens", "unitPrice": 0.00071, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "Mnstrl 3B FT Tokens", "unitPrice": 0.001, "unitOfMeasure": "1K"}
 {"productName": "Azure BFL Flux Models", "meterName": "Provisioned Managed Global Unit", "unitPrice": 1.0, "unitOfMeasure": "1/Hour"}
-{"productName": "Azure Mistral Models", "meterName": "Mnstrl 3b Inp FT DZ Tokens", "unitPrice": 5.5e-05, "unitOfMeasure": "1K"}
-{"productName": "Azure BFL Flux Models", "meterName": "Flex Ref DZone Megapixel", "unitPrice": 0.055, "unitOfMeasure": "1"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GLM 5.1 Outp DZ Tokens", "unitPrice": 0.00484, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GLM 5 Inp DZ Tokens", "unitPrice": 0.0011, "unitOfMeasure": "1K"}
+{"productName": "Azure Kimi", "meterName": "K2.5 cached glbl Tokens", "unitPrice": 0.000125, "unitOfMeasure": "1K"}
 {"productName": "Azure Grok Models", "meterName": "Grok 4.1 Inp Glbl Tokens", "unitPrice": 0.0002, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "OCR 4 annot glbl Pages", "unitPrice": 5.0, "unitOfMeasure": "1K"}
 {"productName": "Azure Grok Models", "meterName": "4.3 Cached Inp Glbl L Tokens", "unitPrice": 0.0004, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "MM3.5 Inp glbl Tokens", "unitPrice": 0.0015, "unitOfMeasure": "1K"}
+{"productName": "Azure BFL Flux Models", "meterName": "Flex Ref DZone Megapixel", "unitPrice": 0.055, "unitOfMeasure": "1"}
 {"productName": "Azure Mistral Models", "meterName": "Provisioned Managed Global Unit", "unitPrice": 1.0, "unitOfMeasure": "1/Hour"}
 {"productName": "Azure Fireworks Models", "meterName": "FW GLM 5 Cache Inp DZ Tokens", "unitPrice": 0.00022, "unitOfMeasure": "1K"}
 {"productName": "Cohere Models", "meterName": "Command A Plus Inp Glbl 1M Tokens", "unitPrice": 1.0, "unitOfMeasure": "1M"}
@@ -212,11 +209,11 @@
 {"productName": "Azure Llama Models", "meterName": "Llama 4 Maverick 17B Inp glbl Tokens", "unitPrice": 0.00025, "unitOfMeasure": "1K"}
 {"productName": "Azure Phi Models", "meterName": "Phi-4-reasoning-Output Tokens", "unitPrice": 0.0005, "unitOfMeasure": "1K"}
 {"productName": "Azure Grok Models", "meterName": "Grok 4.2 Outp glbl Tokens", "unitPrice": 0.0025, "unitOfMeasure": "1K"}
-{"productName": "Azure Fireworks Models", "meterName": "FW DeepSeek-V4-Pro Inp DZ Tokens", "unitPrice": 0.00193, "unitOfMeasure": "1K"}
 {"productName": "Azure Llama Models", "meterName": "Llama3.3-Out-FT Tokens", "unitPrice": 0.00071, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW Kimi K2.6 Outp DZ Tokens", "unitPrice": 0.0044, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW MiniMax 3 Outp DZ Tokens", "unitPrice": 0.00132, "unitOfMeasure": "1K"}
 {"productName": "Cohere Models", "meterName": "Command A Plus Outp DZ 1M Tokens", "unitPrice": 4.4, "unitOfMeasure": "1M"}
+{"productName": "Azure Mistral Models", "meterName": "Mnstrl 3b Inp FT DZ Tokens", "unitPrice": 5.5e-05, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW MiniMax M2.5 Outp DZ Tokens", "unitPrice": 0.00132, "unitOfMeasure": "1K"}
 {"productName": "Azure Mistral Models", "meterName": "OCR 2512 glbl Pages", "unitPrice": 2.0, "unitOfMeasure": "1K"}
 {"productName": "Azure Fireworks Models", "meterName": "FW DeepSeekV3.2 Cache Inp DZ Tokens", "unitPrice": 0.00031, "unitOfMeasure": "1K"}
